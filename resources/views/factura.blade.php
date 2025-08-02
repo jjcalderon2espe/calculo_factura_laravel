@@ -11,6 +11,10 @@
         <h1 class="mb-4">Factura</h1>
         <form action="/factura" method="POST">
             @csrf
+            <div class="mb-3">
+                <label for="cliente" class="form-label">Nombre del Cliente</label>
+                <input type="text" class="form-control" id="cliente" name="cliente" required>
+            </div>
         </form>
     </div>
 </body>
